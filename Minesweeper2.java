@@ -6,7 +6,7 @@ public class Minesweeper2 {
     public static void PrintMyBoard(String [][]uboard, int r, int c, boolean InitBoardFlag)
     {
       
-      for (int i = 1; i <= r; i++) 
+      for (int i = 1; i <= r; i++); 
       {
             for (int j = 1; j <= c; j++) 
             {
